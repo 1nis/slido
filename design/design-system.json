@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "generated_by": "Claude Web (claude.ai)",
+    "description": "TEMPLATE — Remplace ce fichier avec ton design system généré via Claude web.",
+    "instructions": "Va sur claude.ai, décris ton moodboard, demande un design system JSON complet."
+  },
+  "colors": {
+    "primary": {
+      "50": "#eff6ff", "100": "#dbeafe", "200": "#bfdbfe", "300": "#93c5fd",
+      "400": "#60a5fa", "500": "#3b82f6", "600": "#2563eb", "700": "#1d4ed8",
+      "800": "#1e40af", "900": "#1e3a8a"
+    },
+    "secondary": { "50": "#f8fafc", "100": "#f1f5f9", "500": "#64748b", "900": "#0f172a" },
+    "semantic": { "success": "#22c55e", "warning": "#f59e0b", "error": "#ef4444", "info": "#3b82f6" },
+    "neutral": {
+      "50": "#fafafa", "100": "#f5f5f5", "200": "#e5e5e5", "300": "#d4d4d4",
+      "400": "#a3a3a3", "500": "#737373", "600": "#525252", "700": "#404040",
+      "800": "#262626", "900": "#171717"
+    },
+    "background": { "default": "#ffffff", "surface": "#f8fafc", "overlay": "rgba(0,0,0,0.5)" },
+    "text": { "primary": "#0f172a", "secondary": "#475569", "disabled": "#94a3b8", "inverse": "#ffffff" }
+  },
+  "typography": {
+    "fontFamily": { "sans": "'Inter', system-ui, sans-serif", "mono": "'JetBrains Mono', monospace" },
+    "scale": {
+      "xs": { "size": "0.75rem", "lineHeight": "1rem" },
+      "sm": { "size": "0.875rem", "lineHeight": "1.25rem" },
+      "base": { "size": "1rem", "lineHeight": "1.5rem" },
+      "lg": { "size": "1.125rem", "lineHeight": "1.75rem" },
+      "xl": { "size": "1.25rem", "lineHeight": "1.75rem" },
+      "2xl": { "size": "1.5rem", "lineHeight": "2rem" },
+      "3xl": { "size": "1.875rem", "lineHeight": "2.25rem" },
+      "4xl": { "size": "2.25rem", "lineHeight": "2.5rem" }
+    },
+    "weight": { "regular": 400, "medium": 500, "semibold": 600, "bold": 700 }
+  },
+  "spacing": {
+    "unit": "4px",
+    "scale": { "0": "0", "1": "0.25rem", "2": "0.5rem", "3": "0.75rem", "4": "1rem", "6": "1.5rem", "8": "2rem", "12": "3rem", "16": "4rem", "20": "5rem", "24": "6rem" }
+  },
+  "borderRadius": { "none": "0", "sm": "0.25rem", "md": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px" },
+  "shadows": {
+    "sm": "0 1px 2px rgba(0,0,0,0.05)", "md": "0 4px 6px -1px rgba(0,0,0,0.1)",
+    "lg": "0 10px 15px -3px rgba(0,0,0,0.1)", "xl": "0 20px 25px -5px rgba(0,0,0,0.1)"
+  },
+  "breakpoints": { "mobile": "640px", "tablet": "768px", "desktop": "1024px", "wide": "1280px" },
+  "accessibility": { "focusRing": { "width": "2px", "color": "primary.500", "offset": "2px" }, "minContrastRatio": 4.5, "minTouchTarget": "44px", "minFontSize": "14px" }
+}
